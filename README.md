@@ -1,4 +1,4 @@
-# POINT OF SALE SYSTEM (GROUP II)
+# POINT OF SALE SYSTEM 
 
 
 ## **Guideline**
